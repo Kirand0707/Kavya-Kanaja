@@ -1,0 +1,37 @@
+[
+
+  {
+      "id": "1",
+      "title": "ಜೋಗದ ಸಿರಿ ಬೆಳಕಿನಲ್ಲಿ",
+      "poet": "ಕೆ. ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್",
+      "preview": "ತುಂಗೆಯ ತೇನೆಯಲ್ಲಿ...",
+      "content": "",
+      "fileName": "poem1.txt",
+      "audio": "poem_audio",
+      "searchTags": "jogada siri nissar ahmed nature kannada poem environment",
+      "category": "Nature"
+  },
+  {
+    "id": "2",
+    "title": "ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ",
+    "poet": "ಕುವೆಂಪು",
+    "preview": "ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ...",
+    "content": "",
+    "fileName": "poem2.txt",
+    "audio": "bharata_audio",
+    "searchTags": "kuvempu patriotism kannada poem india bharatha jananiya thanujathe",
+    "category": "Patriotism"
+  },
+  {
+    "id": "3",
+    "title": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು",
+    "poet": "ಕುವೆಂಪು",
+    "preview": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು...",
+    "content": "",
+    "fileName": "poem3.txt",
+    "audio": "elladaru_audio",
+    "searchTags": "kuvempu philosophy motivation kannada poem yeladaru iru yenthadaru iru",
+    "category": "Philosophy"
+  }
+
+]
